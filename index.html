@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOmni - The Auto-Detecting Developer Utility Suite</title>
+  
+  <!-- Meta tags for SEO -->
+  <meta name="description" content="A premium, ad-free, local-first developer utility suite. Paste anything to automatically format JSON, decode JWTs, convert epoch dates, inspect colors, parse cron schedules, and compute secure hashes. All data stays in your browser.">
+  <meta name="keywords" content="developer tools, json formatter, jwt decoder, epoch converter, base64 encoder, url encoder, color contrast checker, wcag contrast, cron parser, client-side md5 sha256">
+  <meta name="author" content="Gowrishanker">
+  <meta name="theme-color" content="#060913">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="DevOmni - The Auto-Detecting Developer Utility Suite">
+  <meta property="og:description" content="Sleek, ad-free, client-side utility suite for developers. Automatically parses and formats JSON, JWT, timestamps, URLs, colors, and cron.">
+  <meta property="og:type" content="website">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-dot"></span>
+          <span>DevOmni</span>
+        </div>
+      </div>
+      
+      <div class="sidebar-search-box">
+        <input type="text" id="sidebar-search" placeholder="Search tools..." class="search-input" aria-label="Search tools">
+      </div>
+      
+      <ul class="sidebar-menu" id="sidebar-list">
+        <!-- Javascript will inject items here -->
+      </ul>
+      
+      <div class="sidebar-footer">
+        <a href="#" onclick="alert('DevOmni is 100% serverless and private. No user data is ever uploaded.'); return false;" class="privacy-link">🛡️ Privacy Protected</a>
+        <a
+          id="digital-heroes-btn"
+          href="https://digitalheroesco.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="digital-heroes-btn"
+        >Built for Digital Heroes</a>
+        <div class="author-credit">
+          <span class="author-name">Gowrishanker</span>
+          <a href="mailto:gopishettigowrishanker@gmail.com" class="author-email">gopishettigowrishanker@gmail.com</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Workspace -->
+    <main class="main-content">
+      <header class="dashboard-header">
+        <div class="dashboard-title-row">
+          <h1>Smart Toolbox</h1>
+          <div class="status-badge badge-plain" id="auto-detect-badge" title="Click to reset to Smart Auto-Detect mode">
+            Smart Detection Mode
+          </div>
+        </div>
+
+        <div class="omnibox-container">
+          <textarea id="omni-input" class="omnibox-input" placeholder="Paste your code or text here (e.g. JSON, JWT, Epoch, Hex color, Cron, URL)..." autocomplete="off" spellcheck="false" aria-label="OmniBox Input"></textarea>
+          <button id="omni-clear" class="omnibox-clear-btn" title="Clear input" aria-label="Clear input">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="dashboard-body">
+        <div class="active-tool-container" id="active-tool-container">
+          <!-- Javascript will render the active tool here -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Entry Script -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

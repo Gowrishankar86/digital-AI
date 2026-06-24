@@ -1,0 +1,8 @@
+{
+  "name": "devomni",
+  "version": "1.0.0",
+  "description": "Sleek, offline-first developer utility suite with auto-detection",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000 -o"
+  }
+}
